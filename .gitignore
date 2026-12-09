@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+tiny-qwen3/
+handbook_index*
+rules_db*
+*_checkpoint.json
+output/
+board.json
+trace_demo.json

@@ -1,0 +1,6 @@
+# PyTorch 請依照 https://pytorch.org/get-started/locally/ 安裝符合顯示卡 CUDA 版本的版本
+torch>=2.4
+transformers>=4.56
+accelerate>=1.0
+numpy>=1.26
+jupyter
